@@ -1,0 +1,14 @@
+[project]
+name = "corpus-near-deduper"
+version = "0.1.0"
+description = "Paragraph-level near-duplicate removal using shingle hashes"
+authors = [{ name = "mquenii" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+corpusdedupe = "corpusdedupe.cli:main"
+
+[tool.setuptools]
+packages = ["corpusdedupe"]
